@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Sebeta Towing provides 24/7 towing and roadside assistance across the DMV area." />
+    <title>Sebeta Towing | 24/7 DMV Towing & Roadside Assistance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Barlow:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-reveal>
+      <a class="brand" href="#top" aria-label="Sebeta Towing home">
+        <span class="brand-mark">S</span>
+        <span class="brand-text">Sebeta Towing</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#area">Service Area</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-call" href="tel:+15714880625">Call Now</a>
+    </header>
+
+    <main id="top">
+      <section class="hero section-pad">
+        <div class="hero-content" data-reveal>
+          <p class="eyebrow">Open 24/7 | Fast Local Dispatch</p>
+          <h1>Reliable towing when the road turns against you.</h1>
+          <p class="hero-copy">Emergency towing, roadside help, lockouts, jump starts, tire changes, and fuel delivery across the DMV area.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+15714880625">Call (571) 488-0625</a>
+            <a class="btn btn-secondary" href="#contact">Request Help</a>
+          </div>
+        </div>
+        <div class="hero-media" data-reveal>
+          <img src="assets/images/crash_towing1.png" alt="Damaged vehicle being loaded onto a flatbed tow truck" />
+          <div class="hero-card">
+            <p>Average response goal</p>
+            <strong>30 min</strong>
+            <span>Final ETA depends on traffic, weather, and distance.</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="area" class="area section-pad">
+        <div data-reveal>
+          <p class="eyebrow">Service Area</p>
+          <h2>Serving drivers across DC, Northern Virginia, and Maryland.</h2>
+          <p><strong>Heavy-Duty Towing</strong><br />Large-load towing support for box trucks, work vehicles, and heavier roadside recovery needs.</p>
+        </div>
+        <div class="area-feature" data-reveal>
+          <img src="assets/images/heavy-load-towing.png" alt="Heavy-duty tow truck hauling a large box truck" />
+          <div class="area-box">
+            <strong>Service Area</strong>
+            <p>Washington, DC | Northern Virginia | Maryland | highways, neighborhoods, parking lots, homes, and workplaces</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews" class="reviews section-pad">
+        <div class="reviews-copy" data-reveal>
+          <p class="eyebrow">Reviews</p>
+          <h2>Leave us a review.</h2>
+          <p>Your feedback helps local drivers choose Sebeta Towing when they need roadside help.</p>
+        </div>
+        <div class="reviews-panel" data-reveal>
+          <strong>Review Sebeta Towing on your preferred platform.</strong>
+          <p>Choose Google or Yelp to share your experience directly on a trusted review site.</p>
+          <div class="review-links">
+            <a class="btn btn-primary" href="https://www.google.com/search?q=Sebeta+Towing" target="_blank" rel="noopener">Review on Google</a>
+            <a class="btn btn-secondary" href="https://www.yelp.com/search?find_desc=Sebeta+Towing" target="_blank" rel="noopener">Review on Yelp</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section-pad">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow">Get Help</p>
+          <h2>Call first if you are stranded.</h2>
+          <p>For the fastest response, call dispatch directly. Use the form for non-emergency quotes or general questions.</p>
+          <a class="phone-large" href="tel:+15714880625">(571) 488-0625</a>
+        </div>
+        <form class="contact-form" name="contact" method="POST" data-netlify="true" data-reveal>
+          <input type="hidden" name="form-name" value="contact" />
+          <label>
+            Name
+            <input name="name" type="text" autocomplete="name" required />
+          </label>
+          <label>
+            Phone
+            <input name="phone" type="tel" autocomplete="tel" required />
+          </label>
+          <label>
+            What do you need?
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send Request</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Sebeta Towing. 24/7 towing and roadside assistance in the DMV area.</p>
+    </footer>
+
+    <a class="mobile-call" href="tel:+15714880625">Call 24/7 Dispatch</a>
+    <script src="js/main.js"></script>
+  </body>
+</html>
