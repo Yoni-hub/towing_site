@@ -366,6 +366,22 @@ textarea:focus {
   padding: 2rem clamp(1rem, 5vw, 5rem) 6rem;
 }
 
+.thanks-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.thanks-panel {
+  max-width: 44rem;
+}
+
+.thanks-panel p {
+  color: var(--muted);
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  line-height: 1.55;
+}
+
 .mobile-call {
   position: fixed;
   z-index: 30;
